@@ -147,6 +147,10 @@ while True:
         case 6:
             print('\nALTA DE NUEVO PRODUCTO')
 
+            if len(stock) != len(herramientas):
+                print('Primero debe cargar el stock de todas las herramientas')
+                continue
+
             agregar = input('Que herramienta deseas agregar?: ').strip()
 
             if agregar == '':

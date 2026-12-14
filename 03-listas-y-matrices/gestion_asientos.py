@@ -9,8 +9,16 @@ for fila in aula:
     
 while True: # while a_ocupar != -1
     print('')
-    a_ocupar_fila = int(input('Ingrese la fila a ocupar, (-1 para detener el programa): '))
-    a_ocupar_columna = int(input('Ingrese la columna a ocupar, (-1 para detener el programa): '))
+    fila_texto = input('Ingrese la fila a ocupar, (-1 para detener el programa): ').strip()
+    while not (fila_texto.isdecimal() or fila_texto == '-1'):
+        print('Ingrese un número entero, o -1 para salir.')
+        fila_texto = input('Fila: ').strip()
+    columna_texto = input('Ingrese la columna a ocupar, (-1 para detener el programa): ').strip()
+    while not (columna_texto.isdecimal() or columna_texto == '-1'):
+        print('Ingrese un número entero, o -1 para salir.')
+        columna_texto = input('Columna: ').strip()
+    a_ocupar_fila = int(fila_texto)
+    a_ocupar_columna = int(columna_texto)
     
     if a_ocupar_fila in range(0,3) and a_ocupar_columna in range(0,4):
         if aula[a_ocupar_fila][a_ocupar_columna] == 'L':
