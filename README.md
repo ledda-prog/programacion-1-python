@@ -11,8 +11,8 @@ Una colección de 11 programas para practicar validaciones, algoritmos, listas, 
 Requisito: **Python 3.10 o posterior** (se utiliza `match`). Sin dependencias externas.
 
 ```bash
-git clone https://github.com/ledda-prog/programacion-1-python.git
-cd programacion-1-python
+git clone https://github.com/ledda-prog/python-fundamentals.git
+cd python-fundamentals
 python 04-proyectos/sistema_turnos.py
 ```
 
